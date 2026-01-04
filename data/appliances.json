@@ -1,0 +1,39 @@
+[
+    {
+        "id": "93571",
+        "name": "Mixer Bosch",
+        "price": 200000.0,
+        "category": "KITCHEN",
+        "description": "Made in germany with High quality",
+        "amount": 30,
+        "available": true
+    },
+
+    {
+        "id": "95228",
+        "name": "Washing machine ARTEL",
+        "price": 4000000.0,
+        "category": "CLEANING",
+        "description": "Washes perfectly",
+        "amount": 15,
+        "available": true
+    },
+    {
+        "id": "42531",
+        "name": "Vacuum cleaner",
+        "price": 2500000.0,
+        "category": "CLEANING",
+        "description": "Vacuum cleaners made in Japan",
+        "amount": 20,
+        "available": true
+    },
+    {
+        "id": "86119",
+        "name": "Air conditioner",
+        "price": 6000000.0,
+        "category": "CLIMATE",
+        "description": "Quality guaranteed",
+        "amount": 32,
+        "available": true
+    }
+]

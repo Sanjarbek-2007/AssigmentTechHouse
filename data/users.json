@@ -1,0 +1,32 @@
+[
+    {
+        "id": "admin001",
+        "first_name": "Admin",
+        "last_name": "User",
+        "phone": "+998939110441",
+        "password": "1234",
+        "status": "ADMIN",
+        "membership": "GOLD",
+        "registration_date": "2025-12-28"
+    },
+    {
+        "id": "92998",
+        "first_name": "Doniyor",
+        "last_name": "Xudayarov",
+        "phone": "+998974903007",
+        "password": "1234",
+        "status": "ACTIVE",
+        "membership": "GOLD",
+        "registration_date": "2025-12-28"
+    },
+    {
+        "id": "92209",
+        "first_name": "Andrey",
+        "last_name": "Ivanov",
+        "phone": "+123123123",
+        "password": "1234",
+        "status": "ACTIVE",
+        "membership": "BRONZE",
+        "registration_date": "2026-01-03"
+    }
+]

@@ -5,17 +5,16 @@
         "price": 200000.0,
         "category": "KITCHEN",
         "description": "Made in germany with High quality",
-        "amount": 30,
+        "amount": 28,
         "available": true
     },
-
     {
         "id": "95228",
         "name": "Washing machine ARTEL",
         "price": 4000000.0,
         "category": "CLEANING",
         "description": "Washes perfectly",
-        "amount": 15,
+        "amount": 11,
         "available": true
     },
     {

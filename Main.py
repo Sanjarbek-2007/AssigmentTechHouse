@@ -948,25 +948,19 @@ def sign_in():
     global current_user
     clear()
     print("=== Sign In ===\n")
-
     phone = input("Phone: ").strip()
     pwd = getpass.getpass("Password: ")
-
     user = get_user_by_phonenumber(phone)
-
     if not user or user.password != pwd:
         print("✗ Invalid credentials")
         input("Press Enter...")
         return
-
     if user.status == UserStatus.BANNED:
         print("✗ Account is banned")
         input("Press Enter...")
         return
-
     current_user = user
     print(f"✓ Welcome back, {current_user.first_name}!")
-
     if current_user.status == UserStatus.ADMIN:
         input("Admin access granted. Press Enter...")
         admin_menu()
@@ -997,7 +991,6 @@ def sign_up():
         print("✗ Phone cannot be empty")
         input("Press Enter...")
         return
-
     if get_user_by_phonenumber(phone):
         print("✗ Phone number already registered")
         input("Press Enter...")
@@ -1049,15 +1042,15 @@ def start_app():
             id="admin001",
             first_name="Admin",
             last_name="User",
-            phone="0000000000",
-            password="admin123"
+            phone="+998939110441",
+            password="1234"
         )
         admin_user.status = UserStatus.ADMIN
         admin_user.membership = Memberships.GOLD
         add_user(admin_user)
         print("✓ Default admin user created")
-        print("  Phone: 0000000000")
-        print("  Password: admin123")
+        print("  Phone: +998939110441")
+        print("  Password: 1234")
         input("\nPress Enter to continue...")
 
     while True:

@@ -18,5 +18,16 @@
         "total_amount": 10000000.0,
         "delivery_method": "Store Pickup",
         "created_at": "2026-01-03T20:50:38.789423"
+    },
+    {
+        "id": "77518",
+        "user_id": "92998",
+        "items": {
+            "95228": 4,
+            "93571": 2
+        },
+        "total_amount": 16400000.0,
+        "delivery_method": "Store Pickup",
+        "created_at": "2026-01-05T14:07:10.061422"
     }
 ]
